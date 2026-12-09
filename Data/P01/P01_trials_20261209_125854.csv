@@ -1,0 +1,2 @@
+trial,phase,target,plane,feedback,angle,tx,ty,tz,t_go,t_end,s4x,s4y,s4z,ex,ey,ez
+1,fam,H_F,Horizontal,1,0.00000,0.00000,0.00000,0.15000,14.95498,16.96878,-0.03464,0.02164,0.00314,0.00442,0.00139,0.03263

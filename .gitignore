@@ -1,0 +1,53 @@
+# Unity generated folders (recreated when the project is opened)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE / solution files (Unity regenerates them)
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity crash / build artifacts
+sysinfo.txt
+crashlytics-buildinfo*
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CrossPlane: one-shot request file for the scene builder
+CrossPlane_rebuild.request
+
+# Participant data is currently INCLUDED on purpose (Data/ holds only test runs).
+# Before recording real participants, consider uncommenting the next line:
+# /Data/
